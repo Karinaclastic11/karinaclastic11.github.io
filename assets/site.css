@@ -53,5 +53,10 @@ textarea { min-height:320px; resize:vertical; }
 button { font:inherit; font-size:15px; padding:9px 14px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
 button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
 .promo { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 24px; }
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:16px; }
+.gallery figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+.gallery img { display:block; width:100%; height:auto; }
+.gallery figcaption { padding:10px 14px; font-size:13.5px; color:var(--muted); border-top:1px solid var(--line); }
+.alt-install { margin-top:10px; font-size:14.5px; color:var(--muted); }
 footer.site { border-top:1px solid var(--line); margin-top:64px; padding:28px 0; color:var(--muted); font-size:14px; }
 footer.site .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }

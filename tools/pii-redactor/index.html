@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Prompt Secret &amp; PII Redactor: Scrub API Keys, JWTs &amp; Emails Locally</title>
+<meta name="description" content="Free offline browser tool to strip API keys, JWTs, AWS credentials, private keys, emails, and IP addresses before pasting logs or code into ChatGPT or Claude.">
+<link rel="canonical" href="https://larkandlever.github.io/tools/pii-redactor/">
+<link rel="alternate" type="application/rss+xml" title="Lark &amp; Lever Feed" href="https://larkandlever.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lark &amp; Lever">
+<meta property="og:title" content="AI Prompt Secret &amp; PII Redactor: Scrub API Keys, JWTs &amp; Emails Locally">
+<meta property="og:description" content="Free offline browser tool to strip API keys, JWTs, AWS credentials, private keys, emails, and IP addresses before pasting logs or code into ChatGPT or Claude.">
+<meta property="og:url" content="https://larkandlever.github.io/tools/pii-redactor/">
+<meta property="og:image" content="https://larkandlever.github.io/assets/logo-300.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/favicon-32.png" alt="" width="28" height="28">Lark &amp; Lever</a>
+  <nav><a href="/markdown-clipper/">Markdown Clipper</a><a href="/dev-vault/">Dev Vault ($9)</a><a href="/tools/html-to-markdown/">HTML→MD</a><a href="/tools/pii-redactor/">PII Redactor</a></nav>
+</div></header>
+<main class="wrap">
+<section class="tool">
+  <h1>AI Prompt Secret &amp; PII Redactor</h1>
+  <p class="lead">Scrub API keys, JWTs, <code>.env</code> secrets, emails, IPv4 addresses, and credit cards before pasting code or logs into ChatGPT, Claude, or Cursor. Runs 100% inside your browser.</p>
+
+  <div class="toolbar">
+    <label><input type="checkbox" id="opt-secrets" checked> API keys, JWTs, .env &amp; PEM secrets</label>
+    <label><input type="checkbox" id="opt-pii" checked> Emails &amp; phones</label>
+    <label><input type="checkbox" id="opt-net" checked> IPv4 addresses</label>
+    <label><input type="checkbox" id="opt-cards" checked> Credit cards (Luhn)</label>
+  </div>
+
+  <div class="panes">
+    <div>
+      <label for="pii-in" class="pane-label">Input: paste logs, .env, config, or prompt text</label>
+      <textarea id="pii-in" spellcheck="false" placeholder="Paste raw logs, stack traces, or .env snippets here…"></textarea>
+      <div class="actions">
+        <button id="pii-sample" type="button">Load sample log</button>
+        <button id="pii-clear" type="button">Clear</button>
+      </div>
+    </div>
+    <div>
+      <label for="pii-out" class="pane-label">Sanitized output (safe to paste)</label>
+      <textarea id="pii-out" spellcheck="false" readonly></textarea>
+      <div class="actions">
+        <button id="pii-copy" class="primary" type="button">Copy sanitized text</button>
+        <button id="pii-download" type="button">Download .txt</button>
+        <span id="pii-stats" class="muted" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promo">
+  <h2>Researching docs or organizing engineering runbooks?</h2>
+  <p>Clip clean docs without trackers using <a href="/markdown-clipper/">Lark Markdown Clipper</a>, or grab our local-first <a href="/dev-vault/">Lark Dev Vault ($9)</a> with 12 YAML templates (ADRs, Bug Logs, Postmortems) and an offline cashflow tracker.</p>
+</section>
+
+<section>
+  <h2>What gets detected locally</h2>
+  <ul>
+    <li><strong>Cloud &amp; AI keys:</strong> OpenAI (<code>sk-</code>/<code>sk-proj-</code>), Anthropic (<code>sk-ant-</code>), AWS (<code>AKIA</code>/<code>ASIA</code>), GitHub (<code>ghp_</code>, <code>github_pat_</code>), Stripe, Slack, Google API keys.</li>
+    <li><strong>Tokens &amp; credentials:</strong> JWTs (<code>eyJ...</code>), <code>Authorization: Bearer</code> headers, <code>postgres://</code> / <code>mongodb://</code> connection strings, PEM private keys, and <code>KEY=value</code> secrets.</li>
+    <li><strong>Personal &amp; network identifiers:</strong> email addresses, phone numbers, IPv4 addresses, and Luhn-validated payment cards replaced with deterministic placeholders like <code>[OPENAI_KEY_1]</code>.</li>
+  </ul>
+</section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <span>© 2026 Lark &amp; Lever: Small tools. Real leverage.</span>
+  <span><a href="mailto:addbotaitoday@gmail.com">Contact</a> · <a href="/markdown-clipper/privacy.html">Privacy</a></span>
+</div></footer>
+<script src="/assets/pii-redactor.js" defer></script>
+</body>
+</html>
