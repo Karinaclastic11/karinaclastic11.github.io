@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HTML &amp; Rich Text to Markdown Converter: Free, Private, Instant</title>
+<meta name="description" content="Convert HTML or rich text pasted from web pages, Google Docs or Word into clean GitHub-flavored Markdown. Tables, code blocks and links supported. Runs 100% in your browser.">
+<link rel="canonical" href="https://larkandlever.github.io/tools/html-to-markdown/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lark &amp; Lever">
+<meta property="og:title" content="HTML &amp; Rich Text to Markdown Converter: Free, Private, Instant">
+<meta property="og:description" content="Convert HTML or rich text pasted from web pages, Google Docs or Word into clean GitHub-flavored Markdown. Tables, code blocks and links supported. Runs 100% in your browser.">
+<meta property="og:url" content="https://larkandlever.github.io/tools/html-to-markdown/">
+<meta property="og:image" content="https://larkandlever.github.io/assets/logo-300.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo-180.png">
+<link rel="stylesheet" href="/assets/site.css">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/favicon-32.png" alt="" width="28" height="28">Lark &amp; Lever</a>
+  <nav><a href="/markdown-clipper/">Markdown Clipper</a><a href="/tools/html-to-markdown/">Free tools</a></nav>
+</div></header>
+<main class="wrap">
+<section class="tool">
+  <h1>HTML &amp; Rich Text → Markdown</h1>
+  <p class="lead">Paste HTML <em>or</em> copy-paste straight from a web page, Google Docs or Word. You get clean, GitHub-flavored Markdown instantly. Nothing leaves your browser.</p>
+
+  <div class="toolbar">
+    <label><input type="checkbox" id="opt-gfm" checked> GFM tables &amp; task lists</label>
+    <label>Bullets <select id="opt-bullet"><option value="-">-</option><option value="*">*</option></select></label>
+    <label>Headings <select id="opt-heading"><option value="atx"># ATX</option><option value="setext">Setext</option></select></label>
+  </div>
+
+  <div class="panes">
+    <div>
+      <label for="in" class="pane-label">Input: paste rich text or HTML</label>
+      <div id="rich" class="rich" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Paste formatted text here (Ctrl+V)…"></div>
+      <textarea id="in" spellcheck="false" placeholder="…or paste raw HTML here"></textarea>
+    </div>
+    <div>
+      <label for="out" class="pane-label">Markdown</label>
+      <textarea id="out" spellcheck="false" readonly></textarea>
+      <div class="actions">
+        <button id="copy" class="primary">Copy Markdown</button>
+        <button id="download">Download .md</button>
+        <button id="clear">Clear</button>
+        <span id="stats" class="muted" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promo">
+  <h2>Clipping whole web pages?</h2>
+  <p><a href="/markdown-clipper/">Lark Markdown Clipper</a> converts any page, selection or link to Markdown in one click, straight from your browser toolbar.</p>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <p>The converter uses <a href="https://github.com/mixmark-io/turndown" rel="noopener">Turndown</a> with the GFM plugin. Rich text you paste is parsed by your browser's DOM parser (scripts never run) and converted locally. No uploads, no logs.</p>
+  <h3>Supported</h3>
+  <ul>
+    <li>Headings, bold/italic, links and images (as Markdown links)</li>
+    <li>Ordered, unordered and task lists</li>
+    <li>Tables (GitHub-flavored) and fenced code blocks</li>
+    <li>Strikethrough and blockquotes</li>
+  </ul>
+</section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <span>© 2026 Lark &amp; Lever: Small tools. Real leverage.</span>
+  <span><a href="mailto:addbotaitoday@gmail.com">Contact</a> · <a href="/markdown-clipper/privacy.html">Privacy</a></span>
+</div></footer>
+<script src="/assets/vendor/turndown.js" defer></script>
+<script src="/assets/vendor/turndown-plugin-gfm.js" defer></script>
+<script src="/assets/html-to-markdown.js" defer></script>
+</body>
+</html>
