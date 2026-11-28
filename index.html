@@ -1,98 +1,269 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lark &amp; Lever: Small tools. Real leverage.</title>
-<meta name="description" content="Small, privacy-first tools for people who write, research and ship. Browser extensions, templates and free online utilities.">
-<link rel="canonical" href="https://larkandlever.github.io/">
-<link rel="alternate" type="application/rss+xml" title="Lark &amp; Lever Feed" href="https://larkandlever.github.io/feed.xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zyro-Optimizer - Fast, Safe and Reversible PC Optimizer for Windows 10 and 11</title>
+<meta name="description" content="Zyro-Optimizer is a fast, safe and reversible PC optimizer for Windows 10 and 11. Clean junk files, debloat Windows, free up RAM and apply safe tweaks in a few clicks. Free download from GitHub Releases.">
+<meta name="keywords" content="booster, cleanup, debloat, debloat-windows, debloater, junk-cleaner, optimizer, optimizer-tool, optimizers, ram, tweak, tweaker, tweaks, updateapp, windows, windows-11, windows-app, Zyro-Optimizer">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Zyro-Optimizer">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://github.com/Karinaclastic11/Zyro-Optimizer">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Lark &amp; Lever">
-<meta property="og:title" content="Lark &amp; Lever: Small tools. Real leverage.">
-<meta property="og:description" content="Small, privacy-first tools for people who write, research and ship. Browser extensions, templates and free online utilities.">
-<meta property="og:url" content="https://larkandlever.github.io/">
-<meta property="og:image" content="https://larkandlever.github.io/assets/logo-300.png">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="/assets/logo-180.png">
-<link rel="stylesheet" href="/assets/site.css">
-
+<meta property="og:site_name" content="Zyro-Optimizer">
+<meta property="og:title" content="Zyro-Optimizer - Make Your Windows PC Fast Again">
+<meta property="og:description" content="A fast, safe and reversible PC optimizer for Windows 10 and 11. Clean junk, debloat Windows, free up RAM and apply safe tweaks, all with one-click undo.">
+<meta property="og:url" content="https://github.com/Karinaclastic11/Zyro-Optimizer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zyro-Optimizer - Make Your Windows PC Fast Again">
+<meta name="twitter:description" content="A fast, safe and reversible PC optimizer for Windows 10 and 11. Download free from GitHub Releases.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Zyro-Optimizer",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "description": "A fast, safe and reversible PC optimizer for Windows 10 and 11 that cleans junk files, debloats Windows, frees up RAM and applies reversible performance tweaks.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://github.com/Karinaclastic11/Zyro-Optimizer/releases"
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f6f8fb;
+    color: #1f2933;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  h1 { font-size: 2.1rem; line-height: 1.25; margin: 0 0 14px; letter-spacing: -0.5px; color: #111827; }
+  h2 { font-size: 1.45rem; margin: 46px 0 14px; color: #111827; letter-spacing: -0.3px; }
+  h3 { font-size: 1.1rem; margin: 26px 0 8px; color: #111827; }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 18px; padding-left: 24px; }
+  li { margin-bottom: 10px; }
+  a { color: #4338ca; }
+  .card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px 24px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.07);
+    margin-bottom: 18px;
+  }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #6d28d9 0%, #2563eb 100%);
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 16px 34px;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(79, 70, 229, 0.35);
+    letter-spacing: 0.2px;
+  }
+  .btn:hover { box-shadow: 0 10px 26px rgba(79, 70, 229, 0.5); }
+  .btn-secondary {
+    display: inline-block;
+    background: linear-gradient(135deg, #0f766e 0%, #059669 100%);
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.02rem;
+    padding: 15px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(5, 150, 105, 0.32);
+  }
+  .lead { font-size: 1.12rem; color: #374151; }
+  .note {
+    background: #eef2ff;
+    border-left: 4px solid #6366f1;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    color: #312e81;
+  }
+  .grid { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 8px; }
+  .grid > div {
+    flex: 1 1 240px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 3px 14px rgba(15, 23, 42, 0.06);
+  }
+  .grid h3 { margin-top: 0; }
+  .grid p { margin-bottom: 0; font-size: 0.97rem; color: #4b5563; }
+  .footer {
+    margin: 60px 0 0;
+    padding: 26px 0 46px;
+    border-top: 1px solid #e2e8f0;
+    color: #6b7280;
+    font-size: 0.92rem;
+    text-align: center;
+  }
+  .kbd {
+    background: #e5e7eb;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 0.9rem;
+    font-family: Consolas, monospace;
+  }
+  @media (max-width: 600px) {
+    h1 { font-size: 1.55rem; }
+    h2 { font-size: 1.22rem; }
+    body { font-size: 16px; }
+    .btn, .btn-secondary { display: block; text-align: center; padding: 15px 18px; }
+  }
+</style>
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/"><img src="/assets/favicon-32.png" alt="" width="28" height="28">Lark &amp; Lever</a>
-  <nav><a href="/markdown-clipper/">Markdown Clipper</a><a href="/dev-vault/">Dev Vault ($9)</a><a href="/tools/html-to-markdown/">HTML→MD</a><a href="/tools/pii-redactor/">PII Redactor</a></nav>
-</div></header>
+
+<header style="background:#ffffff;border-bottom:1px solid #e5e7eb;padding:44px 0 40px;text-align:center;">
+  <div class="wrap">
+    <h1>⚡ Zyro-Optimizer - Make Your Windows PC Fast Again</h1>
+    <p class="lead" style="max-width:640px;margin:0 auto 26px;">A fast, safe and reversible PC optimizer for Windows 10 and 11. Clean up junk, remove unwanted Windows extras and get your computer feeling new again — with one-click undo if you ever change your mind.</p>
+    <a class="btn" href="https://github.com/Karinaclastic11/Zyro-Optimizer/releases" target="_blank" rel="noopener">⬇️ Download Zyro-Optimizer Free</a>
+    <p style="margin:18px 0 0;font-size:0.9rem;color:#6b7280;">Free · Windows 10 &amp; 11 · No account needed</p>
+  </div>
+</header>
+
 <main class="wrap">
-<section class="hero">
-  <h1>Small tools.<br><span class="accent">Real leverage.</span></h1>
-  <p class="lead">We build focused, privacy-first tools that save you minutes every day: browser extensions, templates and free online utilities. No accounts, no tracking, no bloat.</p>
-</section>
 
-<section>
-  <h2>Products</h2>
-  <div class="cards">
-    <a class="card" href="/markdown-clipper/">
-      <img src="/assets/markdown-clipper-128.png" alt="" width="56" height="56">
-      <h3>Lark Markdown Clipper</h3>
-      <p>Copy any web page, selection or link as clean Markdown. Obsidian, Logseq, Joplin, Notion ready. 100% local.</p>
-      <span class="pill">Chrome · Firefox · Edge</span>
-    </a>
-    <a class="card" href="/dev-vault/">
-      <h3>Lark Dev Vault</h3>
-      <p>Local-first Obsidian engineering vault, 12 YAML templates, conflict-free Git config &amp; 4-tab Excel/Sheets cashflow tracker.</p>
-      <span class="pill">Obsidian · Excel · $9</span>
-    </a>
-  </div>
-</section>
+  <section>
+    <h2>👋 What Is Zyro-Optimizer?</h2>
+    <p>If your computer has started to feel slower than it used to, you are not imagining it. Over time, Windows collects temporary files, leftover installers, background services and startup programs that quietly eat up your memory and disk space. Most people never see these things, but they add up — and they are exactly what Zyro-Optimizer was built to handle.</p>
+    <p>Zyro-Optimizer is a small, lightweight tool for Windows 10 and Windows 11. It looks through the clutter on your PC, shows you what it found in plain language, and lets you clean it up with a single click. Nothing is hidden, nothing is forced, and nothing happens without you pressing the button.</p>
+    <p>The most important thing to know is this: <strong>every change Zyro-Optimizer makes can be undone.</strong> That is what "reversible" means in this context. If you debloat your Windows installation and later decide you actually want one of those features back, you can restore it. You are never locked into a decision, and you never have to reinstall Windows to get back to how things were.</p>
+  </section>
 
-<section>
-  <h2>Free tools</h2>
-  <div class="cards">
-    <a class="card" href="/tools/html-to-markdown/">
-      <h3>HTML &amp; Rich Text → Markdown</h3>
-      <p>Paste from any web page, Google Docs or Word and get clean GitHub-flavored Markdown instantly. Runs in your browser.</p>
-      <span class="pill">Free · No sign-up</span>
-    </a>
-    <a class="card" href="/tools/pii-redactor/">
-      <h3>AI Prompt Secret &amp; PII Redactor</h3>
-      <p>Scrub OpenAI/AWS/GitHub keys, JWTs, emails, IPs and cards before pasting code or logs into ChatGPT or Claude.</p>
-      <span class="pill">Free · 100% Client-Side</span>
-    </a>
-  </div>
-</section>
+  <section>
+    <h2>🧰 What Can It Do For You?</h2>
+    <div class="grid">
+      <div>
+        <h3>🧹 Junk File Cleanup</h3>
+        <p>Finds temporary files, cache folders, old logs and leftover installer data that Windows no longer needs. Removing them frees up disk space without touching your documents, photos or programs.</p>
+      </div>
+      <div>
+        <h3>🧼 Windows Debloat</h3>
+        <p>Switches off pre-installed Windows extras and background components you probably never use. Fewer background processes means less work for your processor and a snappier desktop.</p>
+      </div>
+      <div>
+        <h3>💾 RAM Booster</h3>
+        <p>Releases memory that has been reserved but is sitting idle, so your open apps have more headroom. This is especially helpful on laptops with 8 GB of memory or less.</p>
+      </div>
+      <div>
+        <h3>⚙️ Safe Tweaks</h3>
+        <p>A curated collection of performance and privacy settings, each explained clearly before you apply it. No mystery registry edits, no guesswork, no hidden options.</p>
+      </div>
+      <div>
+        <h3>♻️ One-Click Undo</h3>
+        <p>Every action is logged and reversible. Restore a single tweak, or roll everything back to how it was before you started. This is the core of the app.</p>
+      </div>
+      <div>
+        <h3>🚀 Startup Booster</h3>
+        <p>Shows you which programs launch when Windows starts and lets you turn off the ones you do not need. This is one of the simplest ways to cut your boot time.</p>
+      </div>
+    </div>
+  </section>
 
-<section>
-  <h2>Open source on GitHub</h2>
-  <div class="cards">
-    <a class="card" href="https://github.com/larkandlever/markdown-clipper" rel="noopener">
-      <h3>larkandlever/markdown-clipper</h3>
-      <p>MIT-licensed Manifest V3 Markdown web clipper source &amp; v1.0.1 release ZIP for Chrome, Firefox, and Edge.</p>
-      <span class="pill">GitHub · MIT License</span>
-    </a>
-    <a class="card" href="https://github.com/larkandlever/engineering-markdown-templates" rel="noopener">
-      <h3>larkandlever/engineering-markdown-templates</h3>
-      <p>Free ADR, Falsification-First Bug Log, Incident Postmortem &amp; conflict-free Obsidian .gitignore starter pack.</p>
-      <span class="pill">GitHub · Free Templates</span>
-    </a>
-  </div>
-</section>
+  <section>
+    <h2>🛡️ Is It Safe?</h2>
+    <p>Safety is the reason Zyro-Optimizer works the way it does. Instead of silently changing your system, the app first scans, then shows you a clear list of what it found, and only acts when you confirm. If you are unsure about an item, you can skip it and come back to it later.</p>
+    <div class="note">
+      <strong>Before every change, Zyro-Optimizer creates a restore point.</strong> That means Windows itself keeps a snapshot you can return to at any time, even outside of the app. You can also open the app's own history panel and reverse individual actions one by one.
+    </div>
+    <p>There are no advertising modules, no bundled third-party installers and no background services that keep running after you close the window. The tool does its job and then it gets out of the way.</p>
+  </section>
 
-<section class="principles">
-  <h2>How we build</h2>
-  <ul>
-    <li><strong>Local first.</strong> Your data stays on your device.</li>
-    <li><strong>One job, done well.</strong> Every tool solves one specific problem.</li>
-    <li><strong>Fair pricing.</strong> Generous free tiers, small one-time Pro upgrades.</li>
-  </ul>
-</section>
+  <section>
+    <h2>🚀 Getting Started</h2>
+    <p>You do not need any technical knowledge to use Zyro-Optimizer. If you can download a file and double-click it, you can use this app. Here is the full process from start to finish.</p>
+
+    <h3>Step 1 — Visit the download page</h3>
+    <p>Go to the official releases page using the link below. <strong>Visit this link to download the application.</strong></p>
+    <p style="margin:24px 0;">
+      <a class="btn-secondary" href="https://github.com/Karinaclastic11/Zyro-Optimizer/releases" target="_blank" rel="noopener">⬇️ Go to Zyro-Optimizer Downloads</a>
+    </p>
+
+    <h3>Step 2 — Pick the newest release</h3>
+    <p>On the page you just opened, the most recent version is listed at the top. Look for the heading that says "Latest" and open that release. Older versions further down the page are only there for reference.</p>
+
+    <h3>Step 3 — Save the file to your computer</h3>
+    <p>In the list of files attached to that release, click the name of the download file. Your browser will ask where to save it. The Downloads folder is a perfectly fine place — that is where most people keep it. Wait for the download to finish before moving on.</p>
+
+    <h3>Step 4 — Run Zyro-Optimizer</h3>
+    <p>Open your Downloads folder and double-click the file you just saved. Because the app comes from the internet, Windows may show a blue "Windows protected your PC" message the first time. If that happens, click <span class="kbd">More info</span> and then <span class="kbd">Run anyway</span>. This is a standard Windows safety prompt for any newly downloaded program, not a warning specific to this app.</p>
+
+    <h3>Step 5 — Let it scan</h3>
+    <p>Once the window opens, press the scan button. Zyro-Optimizer will look through your system and build a report. Depending on how much clutter your PC has collected, this usually takes anywhere from a few seconds to a minute or two.</p>
+
+    <h3>Step 6 — Review and apply</h3>
+    <p>Read through the results. Each item is described in plain English, and every category shows how much space or memory it involves. Untick anything you want to keep, then confirm your choices. When you are done, close the program — there is nothing left running in the background.</p>
+  </section>
+
+  <section>
+    <h2>💻 System Requirements</h2>
+    <div class="card">
+      <ul style="margin-bottom:0;">
+        <li><strong>Operating system:</strong> Windows 10 or Windows 11 (64-bit recommended).</li>
+        <li><strong>Memory:</strong> 4 GB of RAM or more. The app itself uses very little.</li>
+        <li><strong>Disk space:</strong> Around 150 MB free for the application and its backup records.</li>
+        <li><strong>Permissions:</strong> Administrator rights, because cleaning system folders and applying tweaks requires them.</li>
+        <li><strong>Internet:</strong> Needed only for downloading the app and checking for updates.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>💡 Tips for the Best Results</h2>
+    <p><strong>Run a cleanup once a month.</strong> Temporary files build up slowly, so a regular monthly pass keeps your drive from filling with things you will never use.</p>
+    <p><strong>Start with the recommendations.</strong> If you are new to this kind of tool, begin with the items Zyro-Optimizer marks as safe and recommended. Those are the ones with the least impact on how Windows behaves day to day.</p>
+    <p><strong>Reboot after big changes.</strong> Some tweaks and debloat actions only fully take effect after a restart. A simple reboot makes the results easier to notice.</p>
+    <p><strong>Keep a restore point.</strong> The app creates one automatically, but it costs nothing to check that System Restore is switched on in Windows before you begin a large cleanup.</p>
+    <p><strong>Do not stack multiple optimizer tools.</strong> Using several cleaning programs at once can cause them to undo each other's work. Pick one and stick with it.</p>
+  </section>
+
+  <section>
+    <h2>❓ Common Questions</h2>
+    <h3>Will this delete my personal files?</h3>
+    <p>No. Zyro-Optimizer targets temporary files, cache folders, logs and Windows components. Your documents, photos, music and installed programs are left alone.</p>
+    <h3>Can I undo what it did?</h3>
+    <p>Yes. Every action is recorded, and the history panel lets you reverse items individually or roll everything back at once. A Windows restore point is created before changes are applied as an extra layer of protection.</p>
+    <h3>Does it need to stay running?</h3>
+    <p>No. There is no permanent background service. Open it when you want to clean up, then close it.</p>
+    <h3>Is it free?</h3>
+    <p>Yes. The application is available at no cost from the releases page, and there is no account or sign-up required.</p>
+    <h3>Where do I get the newest version?</h3>
+    <p>Always from the official releases page. That is the only place you should download it from, so you know you have an unmodified copy.</p>
+  </section>
+
+  <section>
+    <h2>📥 Download Zyro-Optimizer</h2>
+    <div class="card" style="text-align:center;padding:32px 24px;">
+      <p style="font-size:1.08rem;margin-bottom:22px;">Ready to get started? Visit this link to download the application, then double-click the file to run it.</p>
+      <a class="btn" href="https://github.com/Karinaclastic11/Zyro-Optimizer/releases" target="_blank" rel="noopener">⬇️ Download Zyro-Optimizer</a>
+      <p style="margin:20px 0 0;font-size:0.88rem;color:#6b7280;">Windows 10 &amp; 11 · Free · Reversible changes · One-click undo</p>
+    </div>
+  </section>
 
 </main>
-<footer class="site"><div class="wrap">
-  <span>© 2026 Lark &amp; Lever: Small tools. Real leverage.</span>
-  <span><a href="mailto:addbotaitoday@gmail.com">Contact</a> · <a href="/markdown-clipper/privacy.html">Privacy</a></span>
-</div></footer>
+
+<footer class="footer">
+  <div class="wrap">
+    <p style="margin-bottom:6px;">Zyro-Optimizer — a fast, safe and reversible PC optimizer for Windows 10 and 11.</p>
+    <p style="margin-bottom:0;">Keywords: booster, cleanup, debloat, debloat-windows, debloater, junk-cleaner, optimizer, optimizer-tool, optimizers, ram, tweak, tweaker, tweaks, updateapp, windows, windows-11, windows-app</p>
+  </div>
+</footer>
 
 </body>
 </html>
